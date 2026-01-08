@@ -1,4 +1,4 @@
-Modifying the login file from the cloned second login update branch.
+Modifying the login file from the master branch.
 
 
 Peer-to-Peer Network
